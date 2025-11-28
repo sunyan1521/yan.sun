@@ -1,0 +1,5 @@
+{
+  "name": "QuantAI - 量化交易平台",
+  "description": "专业级量化交易仪表板，具有实时策略回测、交互式可视化功能，并集成了基于 Gemini 的 AI 量化助手。支持长桥 (Longbridge) 交易接口。",
+  "requestFramePermissions": []
+}
